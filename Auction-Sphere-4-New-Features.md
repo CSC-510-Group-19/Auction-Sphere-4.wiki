@@ -10,3 +10,12 @@ Clicking the Messages tab in the navigation bar (only visible if user is signed 
 
 ### Reading Conversations & Responding
 Messages are displayed in chronological order. At the bottom of the conversation chain is a small form where users can write additional messages to contribute to the conversation.
+
+## Notifications
+This iteration adds the foundation of a notification system. This systems allows for different processes to trigger notification events that will alert different users depending on predefined relationships to that action. The notification system was written to be reusable for different purposes, and has some notifications built for this iteration.
+
+### Notifications on Add Bid
+When a user places a bid, the user who was outbid, and the seller receive a notification informing them of the newly placed bid. Notifications are logged to the notification database.
+
+### Reading notifications
+Notifications are accessible to the user from the navigation bar, displaying only unread notifications. Viewing the notification view marks seen notifications as read. Upon reading the notifications, the database is updated to mark the notifications as read.
