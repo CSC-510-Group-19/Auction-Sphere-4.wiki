@@ -19,3 +19,5 @@ When a user places a bid, the user who was outbid, and the seller receive a noti
 
 ### Reading notifications
 Notifications are accessible to the user from the navigation bar, displaying only unread notifications. Viewing the notification view marks seen notifications as read. Upon reading the notifications, the database is updated to mark the notifications as read.
+
+![](https://github.com/CSC-510-Group-19/Auction-Sphere-4/blob/develop/docs/notifications.PNG)
